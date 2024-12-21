@@ -9,3 +9,12 @@ Erreichbar wochentags 09.00 bis 17.30 Uhr. Ausserhalb dieser Zeiten erhalten Sie
     Kundenkarte: +41 44 271 22 30
     Baloise Visa Debit-Karten: +41 44 271 22 30
     Swiss Bankers Travel Cash: +41 31 710 12 15
+
+## RegioBank
+Notfallnummern & E-Banking- und TWINT-Support: bei Verlust/Diebstahl von Debit- & Kreditkarten sowie Fragen rund um E-Banking.
+
+    Debit Mastercard (24/7): [032 624 15 66](tel:0326241566)
+    Kreditkarten (24/7): [058 958 83 83](tel:0589588383)
+    E-Banking- und TWINT-Support: [032 624 15 55](tel:0326241555) / [ebanking@regiobank.ch](mailto:ebanking@regiobank.ch)
+    Mo - Fr 07:00 - 21:00 Uhr / Sa 08:00 - 12:00 Uhr
+
