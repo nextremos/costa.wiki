@@ -23,3 +23,6 @@ UBS Card Center
 
     Nur für Anfragen zu Ihrer Kreditkarte/Prepaidkarte:  +41 44 828 31 35 
     E-Banking: Telefon 0848 848 062
+
+## Cembra
+    Verlorene oder gestohlene Kreditkarte International (7/24): +41(0)44 439 54 50
