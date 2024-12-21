@@ -59,3 +59,34 @@ https://www.eda.admin.ch/countries/costa-rica/de/home/vertretungen/botschaft.htm
     Centro Colón
     10102 San José
     Costa Rica
+
+## Sixt
+    Das Büro von Sixt befindet sich ca. 1,5 km östlich vom internationalen Flughafen. 
+    Die Mietwagenfirma offeriert einen kostenlosen Transfer vom Flughafen zum Büro 
+    und zurück. Bitte warten Sie beim Restaurant Malinche, direkt neben den 
+    internationalen Ankünften auf den Bus von Sixt.
+    
+    Sixt Rent a Car Alajuela (Flughafen) 
+    Tel.  +506 2431 3803 
+    24-Stunden-Notfallnr.  +506 8873 6668 (Nachricht hinterlassen) 
+    WhatsApp +506 6027 7498 
+    Öffnungszeiten: Mo-So 06:00 bis 22:00 Uhr
+    
+    Mietwagenübernahme/-rückgabe beim internationalen Flughafen Daniel Oduber, 
+    Liberia: 
+    
+    Das Büro von Sixt befindet sich an der Plaza Futura,  ca. 5 km weit vom Flughafen 
+    entfernt. Die Mietwagenfirma offeriert einen kostenlosen Transfer vom Flughafen 
+    zum Büro und zurück.
+    
+    Sixt Rent a Car Plaza Futura Guanacaste 50101 Liberia 
+    Tel.  +506 4000 7496 
+    Öffnungszeiten: Mo-So 08:00 bis 19:30 Uhr
+    
+    Adresse:
+     Sixt Rent a Car Costa Rica
+     Alajuela, San José
+     CR-0000 San José
+     Tel:+506 (0) 2431 3803
+     Emergency:+506 (0) 8873 6668
+     WhatsApp: +506 6027 7498
