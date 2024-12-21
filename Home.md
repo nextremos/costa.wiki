@@ -18,6 +18,7 @@ Notfallnummern & E-Banking- und TWINT-Support: bei Verlust/Diebstahl von Debit- 
     E-Banking- und TWINT-Support: +41 32 624 15 55 / ebanking@regiobank.ch
       Mo - Fr 07:00 - 21:00 Uhr / Sa 08:00 - 12:00 Uhr
 
-##UBS
+## UBS
 UBS Card Center
- +41 44 828 31 35 (Nur für Anfragen zu Ihrer Kreditkarte/Prepaidkarte)
+ Nur für Anfragen zu Ihrer Kreditkarte/Prepaidkarte:  +41 44 828 31 35 
+ E-Banking: Telefon 0848 848 062
