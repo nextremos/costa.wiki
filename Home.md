@@ -1,5 +1,11 @@
 Welcome to the costa wiki!
 
+## Travelhouse
+Dringende Notfälle
+
+    Bei ganz dringenden und vor Ort nicht lösbaren Notfällen ausserhalb der Bürozeiten können Sie die 
+    Pikettnummer +41 (0) 79 501 70 99 (nur Anrufe; keine SMS/WhatsApp) in der Schweiz kontaktieren.
+
 ## Baloise
 Kundenservice Bank: [0848 800 806](tel:0848800806)
 Aus dem Ausland: +41 58 285 33 33
