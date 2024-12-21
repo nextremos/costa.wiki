@@ -30,3 +30,32 @@ UBS Card Center
 
 ## Helsana
 Notfallnummer: +41 58 340 16 11
+
+## Botschaft
+https://www.eda.admin.ch/countries/costa-rica/de/home/vertretungen/botschaft.html
+
+    Embajada de Suiza
+    Edificio Centro Colón
+    10° piso, Paseo Colón
+    San José
+    Costa Rica
+    
+    Karte: https://www.openstreetmap.org/?mlat=9.93640000000000&mlon=-84.09640000000000&zoom=15
+    
+    Telefon
+    Zentrale +506 22 21 48 29
+    
+    Fax
+    Zentrale +506 22 55 28 31
+    
+    Zentrale: sanjose@eda.admin.ch
+    Konsularische Dienstleistungen: sanjose.cc@eda.admin.ch
+    
+    Webseite Zentrale: http://www.eda.admin.ch/sanjose
+    
+    Postadresse
+    Embajada de Suiza
+    Apartado 895 - 1007
+    Centro Colón
+    10102 San José
+    Costa Rica
