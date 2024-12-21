@@ -15,6 +15,6 @@ Notfallnummern & E-Banking- und TWINT-Support: bei Verlust/Diebstahl von Debit- 
 
     Debit Mastercard (24/7): 032 624 15 66
     Kreditkarten (24/7): 058 958 83 83
-    E-Banking- und TWINT-Support: 032 624 15 55 / [ebanking@regiobank.ch](mailto:ebanking@regiobank.ch)
+    E-Banking- und TWINT-Support: 032 624 15 55 / ebanking@regiobank.ch
       Mo - Fr 07:00 - 21:00 Uhr / Sa 08:00 - 12:00 Uhr
 
