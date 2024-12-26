@@ -37,6 +37,9 @@ UBS Card Center
 ## Helsana
 Notfallnummer: +41 58 340 16 11
 
+## CSS
+24-hr emergency number: +41 (0)58 277 77 77.
+
 ## Botschaft
 https://www.eda.admin.ch/countries/costa-rica/de/home/vertretungen/botschaft.html
 
